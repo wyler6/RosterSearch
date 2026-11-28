@@ -1,0 +1,1 @@
+Adds a search box to the Guild & Communities roster. Type to filter members by name, class, zone, rank, notes or professions — sorting, scrolling and right-click menus keep working on the filtered list.
