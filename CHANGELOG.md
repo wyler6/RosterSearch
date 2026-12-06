@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- **Fixed "blocked from an action only available to the Blizzard UI".** Editing a guild or officer note (or changing a
+  rank) after using the search no longer fails; the addon no longer touches Blizzard's roster list.
+- **Dims instead of hides.** Non-matching members are dimmed in place, so the list no longer shrinks and every row
+  stays clickable. Pending invites are dimmed rather than hidden.
+- **Match count and scrollbar markers.** The box shows how many members match, and gold marks along the scrollbar
+  show where they are in a long roster.
+
 ## 1.0.0
 
 - **Search box on the Guild & Communities roster.** Type to filter members as you type; matches name, class,

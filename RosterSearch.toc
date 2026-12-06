@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Roster Search
-## Notes: Adds a search box to the Guild & Communities roster that filters members by name, level, class, zone, rank, note or officer note. Multi-word searches are ANDed.
-## Version: 1.0.0
+## Notes: Adds a search box to the Guild & Communities roster that dims members who do not match by name, level, class, zone, rank, note or officer note. Multi-word searches are ANDed.
+## Version: 1.1.0
 ## Author: wyler6
 ## IconTexture: Interface\AddOns\RosterSearch\Media\icon
 ## X-Category: Guild

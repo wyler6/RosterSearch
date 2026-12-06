@@ -1,8 +1,9 @@
 # Roster Search
 
 Adds a search box to the Guild & Communities roster in WoW Forever. Typing
-filters the member list; sorting, the Show Offline Members toggle, scrolling and
-right-click menus all keep working on the filtered list.
+dims everyone who doesn't match, shows a match count and marks the matches along
+the scrollbar; sorting, the Show Offline Members toggle, scrolling, right-click
+menus and note editing all keep working normally.
 
 ## Install
 
@@ -21,9 +22,9 @@ client (or `/reload`) and enable it in the AddOns list.
   top-right of the member list.
 - It matches name, class, zone, rank, public note, officer note and professions,
   case-insensitively.
-- A number matches level exactly: `60` shows level 60s only.
+- A number matches level exactly: `60` finds level 60s only.
 - Multiple words are ANDed: `60 warrior` matches level 60 warriors.
-- Pending invites are hidden while a search is active.
+- Pending invites are dimmed while a search is active.
 - The box shows only in the roster view, not in chat, and clears when the
   window closes.
 - Hover over the box for a tooltip summarising what it searches.
@@ -36,9 +37,10 @@ client (or `/reload`) and enable it in the AddOns list.
 
 ## How it works
 
-The addon only filters what the roster displays; it never modifies Blizzard's
-member lists, so sorting, "Show Offline Members" and other addons that read
-them are unaffected.
+The addon never modifies Blizzard's roster. It only reads it and draws its own
+dim overlays, count and scrollbar markers on top, so the list keeps every row,
+sorting, "Show Offline Members" and other addons are unaffected, and Blizzard's
+protected actions (such as editing notes) are never blocked.
 
 ## License
 
